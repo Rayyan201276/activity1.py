@@ -1,0 +1,5 @@
+print("Welcome to the world of coding!")
+print(4)
+print("\nHello Python \n")
+print("hello",5)
+print("welcome to", end=" Codingal")
